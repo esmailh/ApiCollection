@@ -1,0 +1,42 @@
+{
+  "id": "a91177e83b6647f6a3f7f6aa652430a8",
+  "metadata": {},
+  "collectionId": "dd91c6604b0149288633ad8377851c48",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "GetAllAnnouncement",
+  "method": "GET",
+  "url": "https://dev-bff.okala.com/api/titanic/v1/Announcement/list",
+  "body": {
+    "type": "none",
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "headers": {},
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "orderKey": "a2",
+  "_redacted": [
+    "auth.credentials.password"
+  ]
+}

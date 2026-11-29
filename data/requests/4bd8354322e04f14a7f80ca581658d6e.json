@@ -1,0 +1,42 @@
+{
+  "id": "4bd8354322e04f14a7f80ca581658d6e",
+  "metadata": {},
+  "collectionId": "e6074c02942a45099f730b5a8ccb596e",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "EditTemplate",
+  "method": "PUT",
+  "url": "https://dev-bff.okala.com/api/mercury/v1/templates",
+  "body": {
+    "type": "text",
+    "text": {
+      "format": "application/json",
+      "value": "{\n  \"id\":28,\n  \"title\": \"تست 12489\",\n  \"name\": \"تست jh52566366jhjhjhjh\",\n  \"content\": \"یبسبسبسبسب\",\n  \"tenant\": \"okala\",\n  \"scope\": \"bulk-sms\",\n  \"active\": true\n}"
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "headers": {},
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "orderKey": "a2",
+  "_redacted": [
+    "auth.credentials.password"
+  ]
+}

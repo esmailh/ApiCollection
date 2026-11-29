@@ -1,0 +1,19 @@
+{
+  "id": "d2a4d14b13f24d86ad47300516a0fdb9",
+  "metadata": {},
+  "icon": {
+    "name": "default",
+    "color": "gray"
+  },
+  "auth": {
+    "type": "none",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "Notification-Admin",
+  "orderKey": "a4"
+}

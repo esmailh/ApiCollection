@@ -1,0 +1,54 @@
+{
+  "id": "500598a69782401b82f85c24c1d3cae6",
+  "metadata": {},
+  "collectionId": "dd91c6604b0149288633ad8377851c48",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "GetCityAnnouncement",
+  "method": "GET",
+  "url": "https://dev-apigateway.okala.com/api/titanic/v1/Announcement",
+  "body": {
+    "type": "none",
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "pathParams": {},
+  "queryParams": {
+    "96fee1e641274bf6905ded7079d5c561": {
+      "id": "96fee1e641274bf6905ded7079d5c561",
+      "name": "cityId",
+      "value": "129",
+      "enabled": true,
+      "orderKey": "a0"
+    },
+    "8b3eae74d36443169569288025c2230d": {
+      "id": "8b3eae74d36443169569288025c2230d",
+      "name": "tenant",
+      "value": "okala",
+      "enabled": true,
+      "orderKey": "a1"
+    }
+  },
+  "headers": {},
+  "auth": {
+    "type": "inherited",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "orderKey": "a5"
+}

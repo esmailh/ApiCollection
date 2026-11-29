@@ -1,0 +1,21 @@
+{
+  "id": "dd91c6604b0149288633ad8377851c48",
+  "orderKey": "a0",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "Announcement",
+  "icon": {
+    "name": "default",
+    "color": "gray"
+  },
+  "auth": {
+    "type": "bearer",
+    "target": "headers",
+    "credentials": {
+      "username": "",
+      "password": ""
+    }
+  },
+  "_redacted": [
+    "auth.credentials.password"
+  ]
+}

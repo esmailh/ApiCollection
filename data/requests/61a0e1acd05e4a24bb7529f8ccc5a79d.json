@@ -1,0 +1,39 @@
+{
+  "id": "61a0e1acd05e4a24bb7529f8ccc5a79d",
+  "metadata": {},
+  "collectionId": null,
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "",
+  "method": "POST",
+  "url": "https://dev-apigateway.okala.com/api/unicorn/v1/catalog/recommendation",
+  "body": {
+    "type": "text",
+    "text": {
+      "format": "application/json",
+      "value": "[\n  {\n    \"StoreId\": 7096,\n    \"ProductIds\": [430]\n  }\n]"
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "headers": {},
+  "auth": {
+    "type": "none",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "orderKey": "a0"
+}

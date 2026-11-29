@@ -1,0 +1,17 @@
+{
+  "format": "httpie-git-sync",
+  "schemaVersion": 1,
+  "app": {
+    "name": "HTTPie",
+    "version": "2025.2.0"
+  },
+  "excludeSecrets": true,
+  "collections": {
+    "workspaces": 1,
+    "collections": 8,
+    "requestspecs": 23,
+    "environments": 1,
+    "variables": 0,
+    "variablevalues": 0
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "e742f2e570374d38a50bc689c6d58f15",
+  "metadata": {},
+  "collectionId": "e6074c02942a45099f730b5a8ccb596e",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "GetScopes",
+  "method": "GET",
+  "url": "https://dev-bff.okala.com/api/mercury/v1/templates/scopes",
+  "body": {
+    "type": "none",
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "headers": {
+    "7c33531d777a4fcf95f7c7305401ae0a": {
+      "id": "7c33531d777a4fcf95f7c7305401ae0a",
+      "name": "accept",
+      "value": "*/*",
+      "enabled": true,
+      "orderKey": "a0"
+    }
+  },
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "orderKey": "a5",
+  "_redacted": [
+    "auth.credentials.password"
+  ]
+}

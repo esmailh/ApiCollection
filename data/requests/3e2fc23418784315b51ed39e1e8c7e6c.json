@@ -1,0 +1,47 @@
+{
+  "id": "3e2fc23418784315b51ed39e1e8c7e6c",
+  "metadata": {},
+  "collectionId": "6710a2d13a8a4f04ae05dbb6448bb09e",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "",
+  "method": "GET",
+  "url": "typesense-dev.okala.com/collections/unicorn_Products_TYPESENSE_V14_Development/documents/search?q=*&query_by=barcode&filter_by=barcode:=6260265100684'",
+  "body": {
+    "type": "none",
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "headers": {
+    "1b826261a60e4467bf4ec3ba43bd6ddb": {
+      "id": "1b826261a60e4467bf4ec3ba43bd6ddb",
+      "name": "x-typesense-api-key",
+      "value": "jguhZJjpL9wB9MoinrhjJ08aonJV8HtP",
+      "enabled": true,
+      "orderKey": "a0"
+    }
+  },
+  "auth": {
+    "type": "none",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "orderKey": "a1"
+}

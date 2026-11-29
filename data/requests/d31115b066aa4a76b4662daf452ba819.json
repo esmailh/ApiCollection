@@ -1,0 +1,42 @@
+{
+  "id": "d31115b066aa4a76b4662daf452ba819",
+  "metadata": {},
+  "collectionId": "e6074c02942a45099f730b5a8ccb596e",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "",
+  "method": "GET",
+  "url": "https://dev-bff.okala.com/api/mercury/v1/templates?filters=scope==call-center-send-message,active==true,name@=payment",
+  "body": {
+    "type": "none",
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "headers": {},
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "orderKey": "a6",
+  "_redacted": [
+    "auth.credentials.password"
+  ]
+}

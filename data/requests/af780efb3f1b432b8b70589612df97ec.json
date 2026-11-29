@@ -1,0 +1,42 @@
+{
+  "id": "af780efb3f1b432b8b70589612df97ec",
+  "metadata": {},
+  "collectionId": "6902d92cfc5e41388a338bd035bab619",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "GetSelection",
+  "method": "GET",
+  "url": "https://apigateway.okala.com/api/titanic/v1/notifications/selection",
+  "body": {
+    "type": "none",
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "headers": {},
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "orderKey": "a1",
+  "_redacted": [
+    "auth.credentials.password"
+  ]
+}

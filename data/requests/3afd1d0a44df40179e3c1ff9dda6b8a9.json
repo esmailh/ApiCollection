@@ -1,0 +1,50 @@
+{
+  "id": "3afd1d0a44df40179e3c1ff9dda6b8a9",
+  "metadata": {},
+  "collectionId": "291c0a7a7a4b4033b674821fcdedc48d",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "",
+  "method": "GET",
+  "url": "https://bff.okala.com/api/store-grouper/v1/storegroup/1/available-stores",
+  "body": {
+    "type": "none",
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "headers": {
+    "1889ce1fbf5c4fccbf82dce18709601c": {
+      "id": "1889ce1fbf5c4fccbf82dce18709601c",
+      "name": "accept",
+      "value": "*/*",
+      "enabled": true,
+      "orderKey": "a0"
+    }
+  },
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "orderKey": "a0",
+  "_redacted": [
+    "auth.credentials.password"
+  ]
+}

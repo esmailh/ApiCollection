@@ -1,0 +1,50 @@
+{
+  "id": "067292f8b4d34ff2b18c5757acd55685",
+  "metadata": {},
+  "collectionId": "6902d92cfc5e41388a338bd035bab619",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "AddNotification",
+  "method": "POST",
+  "url": "https://dev-bff.okala.com/api/titanic/v1/Notifications",
+  "body": {
+    "type": "text",
+    "text": {
+      "format": "application/json",
+      "value": "{\n  \"title\": \"آخرین فرصت برای خرید با سوپرتخفیف\",\n  \"text\": \"تا ٪۵۰ سوپرتخفیف انواع کالاهای سوپرمارکتی منتظر شماست. علاوه‌بر تخفیف‌ها، می‌توانید با اعتبار کالابرگ نیز پرداخت کنید و با ارسال همیشه رایگان تحویل بگیرید.\",\n  \"active\": true,\n  \"type\": \"offer\",\n  \"tenant\": \"Okala\",\n  \"expired\": \"2026-07-12T00:00:00.000Z\",\n  \"resource\":[\"09906168196\"],\n  \"visibility\": \"Inbox\",\n  \"priority\": 1,\n  \"public\":false,\n  \"DiscountCode\":\"zsdasd\"\n}"
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "headers": {
+    "939da7581a8a426db33d8db198095c2c": {
+      "id": "939da7581a8a426db33d8db198095c2c",
+      "name": "accept",
+      "value": "*/*",
+      "enabled": true,
+      "orderKey": "a0"
+    }
+  },
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "orderKey": "a0",
+  "_redacted": [
+    "auth.credentials.password"
+  ]
+}

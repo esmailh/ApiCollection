@@ -1,0 +1,65 @@
+{
+  "id": "998e0256ec7a451f851abae19b762b7d",
+  "metadata": {},
+  "collectionId": "dd91c6604b0149288633ad8377851c48",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "UpdateAnnouncement",
+  "method": "PUT",
+  "url": "https://dev-bff.okala.com/api/titanic/v1/Announcement/edit",
+  "body": {
+    "type": "text",
+    "text": {
+      "format": "application/json",
+      "value": "{\n  \"announcementId\":7,\n  \"text\": \"سلام\",\n  \"cites\": [\n    {\n      \"cityId\": 150,\n      \"cityName\": \"اهواز\"\n    },\n{\n      \"cityId\": 160,\n      \"cityName\": \"بوشهر\"\n    }\n  ]\n}"
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "headers": {
+    "585c2fc2676741fb8a746bc9ba86d624": {
+      "id": "585c2fc2676741fb8a746bc9ba86d624",
+      "name": "accept",
+      "value": "*/*",
+      "enabled": true,
+      "orderKey": "a0"
+    },
+    "1a20df7f9b694e3d9ed4f85cd695bf2f": {
+      "id": "1a20df7f9b694e3d9ed4f85cd695bf2f",
+      "name": "Authorization",
+      "value": "",
+      "enabled": true,
+      "orderKey": "a1"
+    },
+    "992a1655c01947bf9634d906c753e3a6": {
+      "id": "992a1655c01947bf9634d906c753e3a6",
+      "name": "Content-Type",
+      "value": "application/json",
+      "enabled": true,
+      "orderKey": "a2"
+    }
+  },
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "orderKey": "a3",
+  "_redacted": [
+    "auth.credentials.password",
+    "headers.1a20df7f9b694e3d9ed4f85cd695bf2f.value"
+  ]
+}
