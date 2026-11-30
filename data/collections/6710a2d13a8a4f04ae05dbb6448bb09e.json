@@ -1,19 +1,18 @@
 {
   "id": "6710a2d13a8a4f04ae05dbb6448bb09e",
-  "metadata": {},
+  "orderKey": "a7",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "typesense",
   "icon": {
     "name": "default",
     "color": "gray"
   },
   "auth": {
     "type": "none",
+    "target": "headers",
     "credentials": {
       "username": "",
       "password": ""
-    },
-    "target": "headers"
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "name": "typesense",
-  "orderKey": "a7"
+    }
+  }
 }

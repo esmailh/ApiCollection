@@ -1,19 +1,18 @@
 {
   "id": "c09efbafc05b42f8a0f37ecedcc43a3c",
-  "metadata": {},
+  "orderKey": "a6",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "Rerun",
   "icon": {
     "name": "default",
     "color": "gray"
   },
   "auth": {
     "type": "none",
+    "target": "headers",
     "credentials": {
       "username": "",
       "password": ""
-    },
-    "target": "headers"
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "name": "Rerun",
-  "orderKey": "a6"
+    }
+  }
 }

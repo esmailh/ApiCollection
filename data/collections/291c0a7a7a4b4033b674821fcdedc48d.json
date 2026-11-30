@@ -1,19 +1,18 @@
 {
   "id": "291c0a7a7a4b4033b674821fcdedc48d",
-  "metadata": {},
+  "orderKey": "a5",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "Carousel",
   "icon": {
     "name": "default",
     "color": "gray"
   },
   "auth": {
     "type": "none",
+    "target": "headers",
     "credentials": {
       "username": "",
       "password": ""
-    },
-    "target": "headers"
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "name": "Carousel",
-  "orderKey": "a5"
+    }
+  }
 }
