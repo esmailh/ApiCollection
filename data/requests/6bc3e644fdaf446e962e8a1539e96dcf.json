@@ -35,8 +35,5 @@
   "settings": {
     "graphqlSchemaFetch": true
   },
-  "orderKey": "a1",
-  "_redacted": [
-    "auth.credentials.password"
-  ]
+  "orderKey": "a1"
 }

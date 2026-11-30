@@ -7,10 +7,10 @@
   },
   "excludeSecrets": true,
   "collections": {
-    "workspaces": 2,
-    "collections": 9,
-    "requestspecs": 24,
-    "environments": 2,
+    "workspaces": 1,
+    "collections": 8,
+    "requestspecs": 23,
+    "environments": 1,
     "variables": 0,
     "variablevalues": 0
   }
