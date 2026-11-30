@@ -1,0 +1,19 @@
+{
+  "id": "0619a51fea6345989f6541ced94318e8",
+  "metadata": {},
+  "icon": {
+    "name": "default",
+    "color": "gray"
+  },
+  "auth": {
+    "type": "none",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "workspaceId": "777403fbc0a8439f81be8ece750559a5",
+  "name": "Carousel",
+  "orderKey": "a0"
+}
