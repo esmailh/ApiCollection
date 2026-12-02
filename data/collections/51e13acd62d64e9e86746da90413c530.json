@@ -1,0 +1,18 @@
+{
+  "id": "51e13acd62d64e9e86746da90413c530",
+  "orderKey": "a8",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "jira",
+  "icon": {
+    "name": "default",
+    "color": "gray"
+  },
+  "auth": {
+    "type": "none",
+    "target": "headers",
+    "credentials": {
+      "username": "",
+      "password": ""
+    }
+  }
+}

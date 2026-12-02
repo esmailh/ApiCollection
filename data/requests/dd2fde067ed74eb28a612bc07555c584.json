@@ -1,16 +1,30 @@
 {
   "id": "dd2fde067ed74eb28a612bc07555c584",
-  "metadata": {},
-  "collectionId": null,
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
   "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "collectionId": null,
+  "orderKey": "a1",
   "name": "",
-  "method": "POST",
   "url": "https://dev-bff.okala.com/api/V1/ofogh/inventory/1/7096/items",
+  "method": "POST",
+  "headers": {},
+  "pathParams": {},
+  "queryParams": {},
+  "auth": {
+    "type": "bearer",
+    "target": "headers",
+    "credentials": {
+      "username": "",
+      "password": ""
+    }
+  },
   "body": {
     "type": "text",
     "text": {
-      "format": "application/json",
-      "value": "[\n  {\n    \"key\": \"6260265100684^7096\",\n    \"legacyStoreId\": 6498,\n    \"discountPercent\": 0,\n    \"discountPrice\": 0,\n    \"barcode\": \"6260265100684\",\n    \"productName\": \"نوشابه پت 300 سی سی کوکاکولا\",\n    \"quantity\": 22222,\n    \"price\": 317000,\n    \"tax\": 0,\n    \"reserveQuantity\": 22222,\n    \"createdOn\": \"2026-04-03T15:25:04.9037163+03:30\"\n  }\n]"
+      "value": "[\n  {\n    \"key\": \"6260265100684^7096\",\n    \"legacyStoreId\": 6498,\n    \"discountPercent\": 0,\n    \"discountPrice\": 0,\n    \"barcode\": \"6260265100684\",\n    \"productName\": \"نوشابه پت 300 سی سی کوکاکولا\",\n    \"quantity\": 22222,\n    \"price\": 317000,\n    \"tax\": 0,\n    \"reserveQuantity\": 22222,\n    \"createdOn\": \"2026-04-03T15:25:04.9037163+03:30\"\n  }\n]",
+      "format": "application/json"
     },
     "form": {
       "isMultipart": false,
@@ -21,21 +35,6 @@
       "variables": ""
     }
   },
-  "pathParams": {},
-  "queryParams": {},
-  "headers": {},
-  "auth": {
-    "type": "bearer",
-    "credentials": {
-      "username": "",
-      "password": ""
-    },
-    "target": "headers"
-  },
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "orderKey": "a1",
   "_redacted": [
     "auth.credentials.password"
   ]

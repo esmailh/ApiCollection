@@ -1,16 +1,30 @@
 {
   "id": "6bc3e644fdaf446e962e8a1539e96dcf",
-  "metadata": {},
-  "collectionId": "dd91c6604b0149288633ad8377851c48",
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
   "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "collectionId": "dd91c6604b0149288633ad8377851c48",
+  "orderKey": "a1",
   "name": "CraeteAnnouncement",
-  "method": "POST",
   "url": "https://dev-bff.okala.com/api/titanic/v1/Announcement",
+  "method": "POST",
+  "headers": {},
+  "pathParams": {},
+  "queryParams": {},
+  "auth": {
+    "type": "bearer",
+    "target": "headers",
+    "credentials": {
+      "username": "",
+      "password": ""
+    }
+  },
   "body": {
     "type": "text",
     "text": {
-      "format": "application/json",
-      "value": "{\n  \"text\": \"تست حاتمی\",\n  \"tenant\": \"tapsimarket\",\n  \"announcementType\": 2,\n  \"cites\": [\n    {\n      \"cityId\":129,\n      \"cityName\": \"string\"\n    }\n  ]\n}"
+      "value": "{\n  \"text\": \"تست حاتمی\",\n  \"tenant\": \"tapsimarket\",\n  \"announcementType\": 2,\n  \"cites\": [\n    {\n      \"cityId\":129,\n      \"cityName\": \"string\"\n    }\n  ]\n}",
+      "format": "application/json"
     },
     "form": {
       "isMultipart": false,
@@ -21,21 +35,6 @@
       "variables": ""
     }
   },
-  "pathParams": {},
-  "queryParams": {},
-  "headers": {},
-  "auth": {
-    "type": "bearer",
-    "credentials": {
-      "username": "",
-      "password": ""
-    },
-    "target": "headers"
-  },
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "orderKey": "a1",
   "_redacted": [
     "auth.credentials.password"
   ]

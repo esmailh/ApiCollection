@@ -1,16 +1,45 @@
 {
   "id": "a4bdae0a53df49d28f339f694173dbab",
-  "metadata": {},
-  "collectionId": "d2a4d14b13f24d86ad47300516a0fdb9",
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
   "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "collectionId": "d2a4d14b13f24d86ad47300516a0fdb9",
+  "orderKey": "a0",
   "name": "icons",
-  "method": "GET",
   "url": "http://localhost:5551/api/titanic/v1/notifications/icons",
+  "method": "GET",
+  "headers": {
+    "7077751ccc6b4e8b9fd4c46efd3a6ac8": {
+      "id": "7077751ccc6b4e8b9fd4c46efd3a6ac8",
+      "orderKey": "a0",
+      "name": "accept",
+      "value": "*/*",
+      "enabled": true
+    },
+    "efc446c858484b719012d26744c08842": {
+      "id": "efc446c858484b719012d26744c08842",
+      "orderKey": "a0",
+      "name": "accept",
+      "value": "*/*",
+      "enabled": true
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "auth": {
+    "type": "bearer",
+    "target": "headers",
+    "credentials": {
+      "username": "",
+      "password": ""
+    }
+  },
   "body": {
     "type": "none",
     "text": {
-      "format": "application/json",
-      "value": ""
+      "value": "",
+      "format": "application/json"
     },
     "form": {
       "isMultipart": false,
@@ -21,36 +50,6 @@
       "variables": ""
     }
   },
-  "pathParams": {},
-  "queryParams": {},
-  "headers": {
-    "7077751ccc6b4e8b9fd4c46efd3a6ac8": {
-      "id": "7077751ccc6b4e8b9fd4c46efd3a6ac8",
-      "name": "accept",
-      "value": "*/*",
-      "enabled": true,
-      "orderKey": "a0"
-    },
-    "efc446c858484b719012d26744c08842": {
-      "id": "efc446c858484b719012d26744c08842",
-      "name": "accept",
-      "value": "*/*",
-      "enabled": true,
-      "orderKey": "a0"
-    }
-  },
-  "auth": {
-    "type": "bearer",
-    "credentials": {
-      "username": "",
-      "password": ""
-    },
-    "target": "headers"
-  },
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "orderKey": "a0",
   "_redacted": [
     "auth.credentials.password"
   ]
