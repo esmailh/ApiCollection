@@ -1,18 +1,18 @@
 {
-  "id": "0bbd0419d23246de9503614f6dedbe36",
-  "orderKey": "a3",
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "name": "Opark",
-  "icon": {
-    "name": "default",
-    "color": "gray"
-  },
   "auth": {
-    "type": "none",
-    "target": "headers",
     "credentials": {
-      "username": "",
-      "password": ""
-    }
-  }
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "none"
+  },
+  "icon": {
+    "color": "gray",
+    "name": "default"
+  },
+  "id": "0bbd0419d23246de9503614f6dedbe36",
+  "name": "Opark",
+  "orderKey": "a3",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }

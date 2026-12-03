@@ -1,46 +1,46 @@
 {
-  "id": "067292f8b4d34ff2b18c5757acd55685",
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "collectionId": "6902d92cfc5e41388a338bd035bab619",
-  "orderKey": "a0",
-  "name": "AddNotification",
-  "url": "https://dev-bff.okala.com/api/titanic/v1/Notifications",
-  "method": "POST",
-  "headers": {
-    "939da7581a8a426db33d8db198095c2c": {
-      "id": "939da7581a8a426db33d8db198095c2c",
-      "orderKey": "a0",
-      "name": "accept",
-      "value": "*/*",
-      "enabled": true
-    }
-  },
-  "pathParams": {},
-  "queryParams": {},
   "auth": {
-    "type": "bearer",
-    "target": "headers",
     "credentials": {
-      "username": "",
-      "password": ""
-    }
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "bearer"
   },
   "body": {
-    "type": "text",
-    "text": {
-      "value": "{\n  \"title\": \"آخرین فرصت برای خرید با سوپرتخفیف\",\n  \"text\": \"تا ٪۵۰ سوپرتخفیف انواع کالاهای سوپرمارکتی منتظر شماست. علاوه‌بر تخفیف‌ها، می‌توانید با اعتبار کالابرگ نیز پرداخت کنید و با ارسال همیشه رایگان تحویل بگیرید.\",\n  \"active\": true,\n  \"type\": \"offer\",\n  \"tenant\": \"Okala\",\n  \"expired\": \"2026-07-12T00:00:00.000Z\",\n  \"resource\":[\"09906168196\"],\n  \"visibility\": \"Inbox\",\n  \"priority\": 1,\n  \"public\":false,\n  \"DiscountCode\":\"zsdasd\"\n}",
-      "format": "application/json"
-    },
     "form": {
-      "isMultipart": false,
-      "fields": {}
+      "fields": {},
+      "isMultipart": false
     },
     "graphql": {
       "query": "",
       "variables": ""
+    },
+    "text": {
+      "format": "application/json",
+      "value": "{\n  \"title\": \"آخرین فرصت برای خرید با سوپرتخفیف\",\n  \"text\": \"تا ٪۵۰ سوپرتخفیف انواع کالاهای سوپرمارکتی منتظر شماست. علاوه‌بر تخفیف‌ها، می‌توانید با اعتبار کالابرگ نیز پرداخت کنید و با ارسال همیشه رایگان تحویل بگیرید.\",\n  \"active\": true,\n  \"type\": \"offer\",\n  \"tenant\": \"Okala\",\n  \"expired\": \"2026-07-12T00:00:00.000Z\",\n  \"resource\":[\"09906168196\"],\n  \"visibility\": \"Inbox\",\n  \"priority\": 1,\n  \"public\":false,\n  \"DiscountCode\":\"zsdasd\"\n}"
+    },
+    "type": "text"
+  },
+  "collectionId": "6902d92cfc5e41388a338bd035bab619",
+  "headers": {
+    "939da7581a8a426db33d8db198095c2c": {
+      "enabled": true,
+      "id": "939da7581a8a426db33d8db198095c2c",
+      "name": "accept",
+      "orderKey": "a0",
+      "value": "*/*"
     }
-  }
+  },
+  "id": "067292f8b4d34ff2b18c5757acd55685",
+  "method": "POST",
+  "name": "AddNotification",
+  "orderKey": "a0",
+  "pathParams": {},
+  "queryParams": {},
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "url": "https://dev-bff.okala.com/api/titanic/v1/Notifications",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }

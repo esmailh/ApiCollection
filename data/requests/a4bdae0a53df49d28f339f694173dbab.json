@@ -1,53 +1,53 @@
 {
-  "id": "a4bdae0a53df49d28f339f694173dbab",
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "collectionId": "d2a4d14b13f24d86ad47300516a0fdb9",
-  "orderKey": "a0",
-  "name": "icons",
-  "url": "http://localhost:5551/api/titanic/v1/notifications/icons",
-  "method": "GET",
-  "headers": {
-    "7077751ccc6b4e8b9fd4c46efd3a6ac8": {
-      "id": "7077751ccc6b4e8b9fd4c46efd3a6ac8",
-      "orderKey": "a0",
-      "name": "accept",
-      "value": "*/*",
-      "enabled": true
-    },
-    "efc446c858484b719012d26744c08842": {
-      "id": "efc446c858484b719012d26744c08842",
-      "orderKey": "a0",
-      "name": "accept",
-      "value": "*/*",
-      "enabled": true
-    }
-  },
-  "pathParams": {},
-  "queryParams": {},
   "auth": {
-    "type": "bearer",
-    "target": "headers",
     "credentials": {
-      "username": "",
-      "password": ""
-    }
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "bearer"
   },
   "body": {
-    "type": "none",
-    "text": {
-      "value": "",
-      "format": "application/json"
-    },
     "form": {
-      "isMultipart": false,
-      "fields": {}
+      "fields": {},
+      "isMultipart": false
     },
     "graphql": {
       "query": "",
       "variables": ""
+    },
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "type": "none"
+  },
+  "collectionId": "d2a4d14b13f24d86ad47300516a0fdb9",
+  "headers": {
+    "7077751ccc6b4e8b9fd4c46efd3a6ac8": {
+      "enabled": true,
+      "id": "7077751ccc6b4e8b9fd4c46efd3a6ac8",
+      "name": "accept",
+      "orderKey": "a0",
+      "value": "*/*"
+    },
+    "efc446c858484b719012d26744c08842": {
+      "enabled": true,
+      "id": "efc446c858484b719012d26744c08842",
+      "name": "accept",
+      "orderKey": "a0",
+      "value": "*/*"
     }
-  }
+  },
+  "id": "a4bdae0a53df49d28f339f694173dbab",
+  "method": "GET",
+  "name": "icons",
+  "orderKey": "a0",
+  "pathParams": {},
+  "queryParams": {},
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "url": "http://localhost:5551/api/titanic/v1/notifications/icons",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }

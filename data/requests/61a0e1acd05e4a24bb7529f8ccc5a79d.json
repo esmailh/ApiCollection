@@ -1,38 +1,38 @@
 {
-  "id": "61a0e1acd05e4a24bb7529f8ccc5a79d",
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "collectionId": null,
-  "orderKey": "a0",
-  "name": "",
-  "url": "https://dev-apigateway.okala.com/api/unicorn/v1/catalog/recommendation",
-  "method": "POST",
-  "headers": {},
-  "pathParams": {},
-  "queryParams": {},
   "auth": {
-    "type": "none",
-    "target": "headers",
     "credentials": {
-      "username": "",
-      "password": ""
-    }
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "none"
   },
   "body": {
-    "type": "text",
-    "text": {
-      "value": "[\n  {\n    \"StoreId\": 7096,\n    \"ProductIds\": [430],\n    \"IsInCartPage\":true\n  }\n]",
-      "format": "application/json"
-    },
     "form": {
-      "isMultipart": false,
-      "fields": {}
+      "fields": {},
+      "isMultipart": false
     },
     "graphql": {
       "query": "",
       "variables": ""
-    }
-  }
+    },
+    "text": {
+      "format": "application/json",
+      "value": "[\n  {\n    \"StoreId\": 7096,\n    \"ProductIds\": [430],\n    \"IsInCartPage\":true\n  }\n]"
+    },
+    "type": "text"
+  },
+  "collectionId": null,
+  "headers": {},
+  "id": "61a0e1acd05e4a24bb7529f8ccc5a79d",
+  "method": "POST",
+  "name": "",
+  "orderKey": "a0",
+  "pathParams": {},
+  "queryParams": {},
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "url": "https://dev-apigateway.okala.com/api/unicorn/v1/catalog/recommendation",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }

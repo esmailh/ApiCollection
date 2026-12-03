@@ -1,38 +1,38 @@
 {
-  "id": "af780efb3f1b432b8b70589612df97ec",
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "collectionId": "6902d92cfc5e41388a338bd035bab619",
-  "orderKey": "a1",
-  "name": "GetSelection",
-  "url": "https://apigateway.okala.com/api/titanic/v1/notifications/selection",
-  "method": "GET",
-  "headers": {},
-  "pathParams": {},
-  "queryParams": {},
   "auth": {
-    "type": "bearer",
-    "target": "headers",
     "credentials": {
-      "username": "",
-      "password": ""
-    }
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "bearer"
   },
   "body": {
-    "type": "none",
-    "text": {
-      "value": "",
-      "format": "application/json"
-    },
     "form": {
-      "isMultipart": false,
-      "fields": {}
+      "fields": {},
+      "isMultipart": false
     },
     "graphql": {
       "query": "",
       "variables": ""
-    }
-  }
+    },
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "type": "none"
+  },
+  "collectionId": "6902d92cfc5e41388a338bd035bab619",
+  "headers": {},
+  "id": "af780efb3f1b432b8b70589612df97ec",
+  "method": "GET",
+  "name": "GetSelection",
+  "orderKey": "a1",
+  "pathParams": {},
+  "queryParams": {},
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "url": "https://apigateway.okala.com/api/titanic/v1/notifications/selection",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }

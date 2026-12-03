@@ -1,60 +1,60 @@
 {
-  "id": "95afa2e5a49942189142c5fb626b97ff",
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "collectionId": "dd91c6604b0149288633ad8377851c48",
-  "orderKey": "a4",
-  "name": "DeleteAnnouncement",
-  "url": "https://dev-bff.okala.com/api/titanic/v1/Announcement/7",
-  "method": "DELETE",
-  "headers": {
-    "260c7988967e42008ecf367cb739bac8": {
-      "id": "260c7988967e42008ecf367cb739bac8",
-      "orderKey": "a0",
-      "name": "accept",
-      "value": "*/*",
-      "enabled": true
-    },
-    "a2e086332dd24cdab1f239b0d7687b73": {
-      "id": "a2e086332dd24cdab1f239b0d7687b73",
-      "orderKey": "a1",
-      "name": "Authorization",
-      "value": "",
-      "enabled": true
-    },
-    "fb75fefffa4047af8e605f0ce3bed90f": {
-      "id": "fb75fefffa4047af8e605f0ce3bed90f",
-      "orderKey": "a2",
-      "name": "Content-Type",
-      "value": "application/json",
-      "enabled": true
-    }
-  },
-  "pathParams": {},
-  "queryParams": {},
   "auth": {
-    "type": "bearer",
-    "target": "headers",
     "credentials": {
-      "username": "",
-      "password": ""
-    }
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "bearer"
   },
   "body": {
-    "type": "none",
-    "text": {
-      "value": "",
-      "format": "application/json"
-    },
     "form": {
-      "isMultipart": false,
-      "fields": {}
+      "fields": {},
+      "isMultipart": false
     },
     "graphql": {
       "query": "",
       "variables": ""
+    },
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "type": "none"
+  },
+  "collectionId": "dd91c6604b0149288633ad8377851c48",
+  "headers": {
+    "260c7988967e42008ecf367cb739bac8": {
+      "enabled": true,
+      "id": "260c7988967e42008ecf367cb739bac8",
+      "name": "accept",
+      "orderKey": "a0",
+      "value": "*/*"
+    },
+    "a2e086332dd24cdab1f239b0d7687b73": {
+      "enabled": true,
+      "id": "a2e086332dd24cdab1f239b0d7687b73",
+      "name": "Authorization",
+      "orderKey": "a1",
+      "value": ""
+    },
+    "fb75fefffa4047af8e605f0ce3bed90f": {
+      "enabled": true,
+      "id": "fb75fefffa4047af8e605f0ce3bed90f",
+      "name": "Content-Type",
+      "orderKey": "a2",
+      "value": "application/json"
     }
-  }
+  },
+  "id": "95afa2e5a49942189142c5fb626b97ff",
+  "method": "DELETE",
+  "name": "DeleteAnnouncement",
+  "orderKey": "a4",
+  "pathParams": {},
+  "queryParams": {},
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "url": "https://dev-bff.okala.com/api/titanic/v1/Announcement/7",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }

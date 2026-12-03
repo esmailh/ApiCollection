@@ -1,9 +1,9 @@
 {
-  "id": "314164f4c8a55d149cc10a1dd3c2109c",
-  "orderKey": "a0",
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "name": "Defaults",
   "color": "gray",
+  "id": "314164f4c8a55d149cc10a1dd3c2109c",
   "isDefault": true,
-  "isLocalOnly": false
+  "isLocalOnly": false,
+  "name": "Defaults",
+  "orderKey": "a0",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }

@@ -1,60 +1,60 @@
 {
-  "id": "998e0256ec7a451f851abae19b762b7d",
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "collectionId": "dd91c6604b0149288633ad8377851c48",
-  "orderKey": "a3",
-  "name": "UpdateAnnouncement",
-  "url": "https://dev-bff.okala.com/api/titanic/v1/Announcement/edit",
-  "method": "PUT",
-  "headers": {
-    "585c2fc2676741fb8a746bc9ba86d624": {
-      "id": "585c2fc2676741fb8a746bc9ba86d624",
-      "orderKey": "a0",
-      "name": "accept",
-      "value": "*/*",
-      "enabled": true
-    },
-    "1a20df7f9b694e3d9ed4f85cd695bf2f": {
-      "id": "1a20df7f9b694e3d9ed4f85cd695bf2f",
-      "orderKey": "a1",
-      "name": "Authorization",
-      "value": "",
-      "enabled": true
-    },
-    "992a1655c01947bf9634d906c753e3a6": {
-      "id": "992a1655c01947bf9634d906c753e3a6",
-      "orderKey": "a2",
-      "name": "Content-Type",
-      "value": "application/json",
-      "enabled": true
-    }
-  },
-  "pathParams": {},
-  "queryParams": {},
   "auth": {
-    "type": "bearer",
-    "target": "headers",
     "credentials": {
-      "username": "",
-      "password": ""
-    }
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "bearer"
   },
   "body": {
-    "type": "text",
-    "text": {
-      "value": "{\n  \"announcementId\":7,\n  \"text\": \"سلام\",\n  \"cites\": [\n    {\n      \"cityId\": 150,\n      \"cityName\": \"اهواز\"\n    },\n{\n      \"cityId\": 160,\n      \"cityName\": \"بوشهر\"\n    }\n  ]\n}",
-      "format": "application/json"
-    },
     "form": {
-      "isMultipart": false,
-      "fields": {}
+      "fields": {},
+      "isMultipart": false
     },
     "graphql": {
       "query": "",
       "variables": ""
+    },
+    "text": {
+      "format": "application/json",
+      "value": "{\n  \"announcementId\":7,\n  \"text\": \"سلام\",\n  \"cites\": [\n    {\n      \"cityId\": 150,\n      \"cityName\": \"اهواز\"\n    },\n{\n      \"cityId\": 160,\n      \"cityName\": \"بوشهر\"\n    }\n  ]\n}"
+    },
+    "type": "text"
+  },
+  "collectionId": "dd91c6604b0149288633ad8377851c48",
+  "headers": {
+    "1a20df7f9b694e3d9ed4f85cd695bf2f": {
+      "enabled": true,
+      "id": "1a20df7f9b694e3d9ed4f85cd695bf2f",
+      "name": "Authorization",
+      "orderKey": "a1",
+      "value": ""
+    },
+    "585c2fc2676741fb8a746bc9ba86d624": {
+      "enabled": true,
+      "id": "585c2fc2676741fb8a746bc9ba86d624",
+      "name": "accept",
+      "orderKey": "a0",
+      "value": "*/*"
+    },
+    "992a1655c01947bf9634d906c753e3a6": {
+      "enabled": true,
+      "id": "992a1655c01947bf9634d906c753e3a6",
+      "name": "Content-Type",
+      "orderKey": "a2",
+      "value": "application/json"
     }
-  }
+  },
+  "id": "998e0256ec7a451f851abae19b762b7d",
+  "method": "PUT",
+  "name": "UpdateAnnouncement",
+  "orderKey": "a3",
+  "pathParams": {},
+  "queryParams": {},
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "url": "https://dev-bff.okala.com/api/titanic/v1/Announcement/edit",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }

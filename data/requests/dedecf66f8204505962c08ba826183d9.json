@@ -1,116 +1,116 @@
 {
-  "id": "dedecf66f8204505962c08ba826183d9",
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "collectionId": "0bbd0419d23246de9503614f6dedbe36",
-  "orderKey": "a0",
-  "name": "",
-  "url": "https://localhost:7020/api/Loki/v1/User/CanReservation",
-  "method": "GET",
-  "headers": {
-    "fce93b4ad5da4de7baf720ccd453923d": {
-      "id": "fce93b4ad5da4de7baf720ccd453923d",
-      "orderKey": "a0",
-      "name": "accept",
-      "value": "application/json, text/plain, */*",
-      "enabled": true
-    },
-    "31381fd396c04447a849e9274727a282": {
-      "id": "31381fd396c04447a849e9274727a282",
-      "orderKey": "a1",
-      "name": "accept-language",
-      "value": "en-GB,en;q=0.9",
-      "enabled": true
-    },
-    "f950d8d5739a4c66a8e7fc66d3d3d4b7": {
-      "id": "f950d8d5739a4c66a8e7fc66d3d3d4b7",
-      "orderKey": "a2",
-      "name": "origin",
-      "value": "https://parking.okala.com",
-      "enabled": true
-    },
-    "67d00f82fdd34e8e84c7c9c124d48afc": {
-      "id": "67d00f82fdd34e8e84c7c9c124d48afc",
-      "orderKey": "a3",
-      "name": "priority",
-      "value": "u=1, i",
-      "enabled": true
-    },
-    "0b2451119e354f5c8d71be384aa5c777": {
-      "id": "0b2451119e354f5c8d71be384aa5c777",
-      "orderKey": "a4",
-      "name": "sec-ch-ua",
-      "value": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
-      "enabled": true
-    },
-    "d50f0e17397c4d46b3f83cb501f36276": {
-      "id": "d50f0e17397c4d46b3f83cb501f36276",
-      "orderKey": "a5",
-      "name": "sec-ch-ua-mobile",
-      "value": "?0",
-      "enabled": true
-    },
-    "9789e57a9b864fcbab8045dd949ccef0": {
-      "id": "9789e57a9b864fcbab8045dd949ccef0",
-      "orderKey": "a6",
-      "name": "sec-ch-ua-platform",
-      "value": "\"Windows\"",
-      "enabled": true
-    },
-    "36c43cac694540e2acd057cd9aa536d1": {
-      "id": "36c43cac694540e2acd057cd9aa536d1",
-      "orderKey": "a7",
-      "name": "sec-fetch-dest",
-      "value": "empty",
-      "enabled": true
-    },
-    "5c51dae6232045868d621c8b973cd4ae": {
-      "id": "5c51dae6232045868d621c8b973cd4ae",
-      "orderKey": "a8",
-      "name": "sec-fetch-mode",
-      "value": "cors",
-      "enabled": true
-    },
-    "c2106efd2eab4ac8b547141db21d62de": {
-      "id": "c2106efd2eab4ac8b547141db21d62de",
-      "orderKey": "a9",
-      "name": "sec-fetch-site",
-      "value": "same-site",
-      "enabled": true
-    },
-    "431caccf9c914d6bad26342aec44e81f": {
-      "id": "431caccf9c914d6bad26342aec44e81f",
-      "orderKey": "aA",
-      "name": "user-agent",
-      "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
-      "enabled": true
-    }
-  },
-  "pathParams": {},
-  "queryParams": {},
   "auth": {
-    "type": "bearer",
-    "target": "headers",
     "credentials": {
-      "username": "",
-      "password": ""
-    }
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "bearer"
   },
   "body": {
-    "type": "none",
-    "text": {
-      "value": "",
-      "format": "application/json"
-    },
     "form": {
-      "isMultipart": false,
-      "fields": {}
+      "fields": {},
+      "isMultipart": false
     },
     "graphql": {
       "query": "",
       "variables": ""
+    },
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "type": "none"
+  },
+  "collectionId": "0bbd0419d23246de9503614f6dedbe36",
+  "headers": {
+    "0b2451119e354f5c8d71be384aa5c777": {
+      "enabled": true,
+      "id": "0b2451119e354f5c8d71be384aa5c777",
+      "name": "sec-ch-ua",
+      "orderKey": "a4",
+      "value": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\""
+    },
+    "31381fd396c04447a849e9274727a282": {
+      "enabled": true,
+      "id": "31381fd396c04447a849e9274727a282",
+      "name": "accept-language",
+      "orderKey": "a1",
+      "value": "en-GB,en;q=0.9"
+    },
+    "36c43cac694540e2acd057cd9aa536d1": {
+      "enabled": true,
+      "id": "36c43cac694540e2acd057cd9aa536d1",
+      "name": "sec-fetch-dest",
+      "orderKey": "a7",
+      "value": "empty"
+    },
+    "431caccf9c914d6bad26342aec44e81f": {
+      "enabled": true,
+      "id": "431caccf9c914d6bad26342aec44e81f",
+      "name": "user-agent",
+      "orderKey": "aA",
+      "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+    },
+    "5c51dae6232045868d621c8b973cd4ae": {
+      "enabled": true,
+      "id": "5c51dae6232045868d621c8b973cd4ae",
+      "name": "sec-fetch-mode",
+      "orderKey": "a8",
+      "value": "cors"
+    },
+    "67d00f82fdd34e8e84c7c9c124d48afc": {
+      "enabled": true,
+      "id": "67d00f82fdd34e8e84c7c9c124d48afc",
+      "name": "priority",
+      "orderKey": "a3",
+      "value": "u=1, i"
+    },
+    "9789e57a9b864fcbab8045dd949ccef0": {
+      "enabled": true,
+      "id": "9789e57a9b864fcbab8045dd949ccef0",
+      "name": "sec-ch-ua-platform",
+      "orderKey": "a6",
+      "value": "\"Windows\""
+    },
+    "c2106efd2eab4ac8b547141db21d62de": {
+      "enabled": true,
+      "id": "c2106efd2eab4ac8b547141db21d62de",
+      "name": "sec-fetch-site",
+      "orderKey": "a9",
+      "value": "same-site"
+    },
+    "d50f0e17397c4d46b3f83cb501f36276": {
+      "enabled": true,
+      "id": "d50f0e17397c4d46b3f83cb501f36276",
+      "name": "sec-ch-ua-mobile",
+      "orderKey": "a5",
+      "value": "?0"
+    },
+    "f950d8d5739a4c66a8e7fc66d3d3d4b7": {
+      "enabled": true,
+      "id": "f950d8d5739a4c66a8e7fc66d3d3d4b7",
+      "name": "origin",
+      "orderKey": "a2",
+      "value": "https://parking.okala.com"
+    },
+    "fce93b4ad5da4de7baf720ccd453923d": {
+      "enabled": true,
+      "id": "fce93b4ad5da4de7baf720ccd453923d",
+      "name": "accept",
+      "orderKey": "a0",
+      "value": "application/json, text/plain, */*"
     }
-  }
+  },
+  "id": "dedecf66f8204505962c08ba826183d9",
+  "method": "GET",
+  "name": "",
+  "orderKey": "a0",
+  "pathParams": {},
+  "queryParams": {},
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "url": "https://localhost:7020/api/Loki/v1/User/CanReservation",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }

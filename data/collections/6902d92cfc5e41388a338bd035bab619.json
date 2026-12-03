@@ -1,18 +1,18 @@
 {
-  "id": "6902d92cfc5e41388a338bd035bab619",
-  "orderKey": "a2",
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "name": "Notification",
-  "icon": {
-    "name": "default",
-    "color": "gray"
-  },
   "auth": {
-    "type": "none",
-    "target": "headers",
     "credentials": {
-      "username": "",
-      "password": ""
-    }
-  }
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "none"
+  },
+  "icon": {
+    "color": "gray",
+    "name": "default"
+  },
+  "id": "6902d92cfc5e41388a338bd035bab619",
+  "name": "Notification",
+  "orderKey": "a2",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }

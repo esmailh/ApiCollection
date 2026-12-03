@@ -1,46 +1,49 @@
 {
-  "id": "3e2fc23418784315b51ed39e1e8c7e6c",
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "collectionId": "6710a2d13a8a4f04ae05dbb6448bb09e",
-  "orderKey": "a1",
-  "name": "",
-  "url": "typesense-dev.okala.com/collections/unicorn_Products_TYPESENSE_V14_Development/documents/search?q=*&query_by=barcode&filter_by=barcode:=b306671373'",
-  "method": "GET",
-  "headers": {
-    "1b826261a60e4467bf4ec3ba43bd6ddb": {
-      "id": "1b826261a60e4467bf4ec3ba43bd6ddb",
-      "orderKey": "a0",
-      "name": "x-typesense-api-key",
-      "value": "jguhZJjpL9wB9MoinrhjJ08aonJV8HtP",
-      "enabled": true
-    }
-  },
-  "pathParams": {},
-  "queryParams": {},
+  "_redacted": [
+    "headers.1b826261a60e4467bf4ec3ba43bd6ddb.value"
+  ],
   "auth": {
-    "type": "none",
-    "target": "headers",
     "credentials": {
-      "username": "",
-      "password": ""
-    }
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "none"
   },
   "body": {
-    "type": "none",
-    "text": {
-      "value": "",
-      "format": "application/json"
-    },
     "form": {
-      "isMultipart": false,
-      "fields": {}
+      "fields": {},
+      "isMultipart": false
     },
     "graphql": {
       "query": "",
       "variables": ""
+    },
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "type": "none"
+  },
+  "collectionId": "6710a2d13a8a4f04ae05dbb6448bb09e",
+  "headers": {
+    "1b826261a60e4467bf4ec3ba43bd6ddb": {
+      "enabled": true,
+      "id": "1b826261a60e4467bf4ec3ba43bd6ddb",
+      "name": "x-typesense-api-key",
+      "orderKey": "a0",
+      "value": ""
     }
-  }
+  },
+  "id": "3e2fc23418784315b51ed39e1e8c7e6c",
+  "method": "GET",
+  "name": "",
+  "orderKey": "a1",
+  "pathParams": {},
+  "queryParams": {},
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "url": "typesense-dev.okala.com/collections/unicorn_Products_TYPESENSE_V14_Development/documents/search?q=*&query_by=barcode&filter_by=barcode:=b306671373'",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }

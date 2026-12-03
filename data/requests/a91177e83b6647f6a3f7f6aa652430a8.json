@@ -1,38 +1,38 @@
 {
-  "id": "a91177e83b6647f6a3f7f6aa652430a8",
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "collectionId": "dd91c6604b0149288633ad8377851c48",
-  "orderKey": "a2",
-  "name": "GetAllAnnouncement",
-  "url": "https://dev-bff.okala.com/api/titanic/v1/Announcement/list",
-  "method": "GET",
-  "headers": {},
-  "pathParams": {},
-  "queryParams": {},
   "auth": {
-    "type": "bearer",
-    "target": "headers",
     "credentials": {
-      "username": "",
-      "password": ""
-    }
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "bearer"
   },
   "body": {
-    "type": "none",
-    "text": {
-      "value": "",
-      "format": "application/json"
-    },
     "form": {
-      "isMultipart": false,
-      "fields": {}
+      "fields": {},
+      "isMultipart": false
     },
     "graphql": {
       "query": "",
       "variables": ""
-    }
-  }
+    },
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "type": "none"
+  },
+  "collectionId": "dd91c6604b0149288633ad8377851c48",
+  "headers": {},
+  "id": "a91177e83b6647f6a3f7f6aa652430a8",
+  "method": "GET",
+  "name": "GetAllAnnouncement",
+  "orderKey": "a2",
+  "pathParams": {},
+  "queryParams": {},
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "url": "https://dev-bff.okala.com/api/titanic/v1/Announcement/list",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }

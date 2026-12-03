@@ -1,9 +1,9 @@
 {
-  "id": "95d4c4b3e4764c7c9113fe95f9d1773c",
   "icon": {
-    "name": "default",
-    "color": "gray"
+    "color": "gray",
+    "name": "default"
   },
-  "orderKey": "a0",
-  "name": "EsmailHatami’s space"
+  "id": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "EsmailHatami’s space",
+  "orderKey": "a0"
 }

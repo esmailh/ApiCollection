@@ -1,46 +1,49 @@
 {
-  "id": "df7080501fd648838e27772d8e54b4dc",
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "collectionId": "6710a2d13a8a4f04ae05dbb6448bb09e",
-  "orderKey": "a0",
-  "name": "",
-  "url": "typesense-dev.okala.com/collections/unicorn_Products_TYPESENSE_V14_Development",
-  "method": "GET",
-  "headers": {
-    "ffce0b84808744e39cc5e04f9b6cdbb8": {
-      "id": "ffce0b84808744e39cc5e04f9b6cdbb8",
-      "orderKey": "a0",
-      "name": "x-typesense-api-key",
-      "value": "jguhZJjpL9wB9MoinrhjJ08aonJV8HtP",
-      "enabled": true
-    }
-  },
-  "pathParams": {},
-  "queryParams": {},
+  "_redacted": [
+    "headers.ffce0b84808744e39cc5e04f9b6cdbb8.value"
+  ],
   "auth": {
-    "type": "none",
-    "target": "headers",
     "credentials": {
-      "username": "",
-      "password": ""
-    }
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "none"
   },
   "body": {
-    "type": "none",
-    "text": {
-      "value": "",
-      "format": "application/json"
-    },
     "form": {
-      "isMultipart": false,
-      "fields": {}
+      "fields": {},
+      "isMultipart": false
     },
     "graphql": {
       "query": "",
       "variables": ""
+    },
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "type": "none"
+  },
+  "collectionId": "6710a2d13a8a4f04ae05dbb6448bb09e",
+  "headers": {
+    "ffce0b84808744e39cc5e04f9b6cdbb8": {
+      "enabled": true,
+      "id": "ffce0b84808744e39cc5e04f9b6cdbb8",
+      "name": "x-typesense-api-key",
+      "orderKey": "a0",
+      "value": ""
     }
-  }
+  },
+  "id": "df7080501fd648838e27772d8e54b4dc",
+  "method": "GET",
+  "name": "",
+  "orderKey": "a0",
+  "pathParams": {},
+  "queryParams": {},
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "url": "typesense-dev.okala.com/collections/unicorn_Products_TYPESENSE_V14_Development",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }

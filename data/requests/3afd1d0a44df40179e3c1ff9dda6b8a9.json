@@ -1,46 +1,46 @@
 {
-  "id": "3afd1d0a44df40179e3c1ff9dda6b8a9",
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
-  "collectionId": "291c0a7a7a4b4033b674821fcdedc48d",
-  "orderKey": "a0",
-  "name": "",
-  "url": "https://bff.okala.com/api/store-grouper/v1/storegroup/1/available-stores",
-  "method": "GET",
-  "headers": {
-    "1889ce1fbf5c4fccbf82dce18709601c": {
-      "id": "1889ce1fbf5c4fccbf82dce18709601c",
-      "orderKey": "a0",
-      "name": "accept",
-      "value": "*/*",
-      "enabled": true
-    }
-  },
-  "pathParams": {},
-  "queryParams": {},
   "auth": {
-    "type": "bearer",
-    "target": "headers",
     "credentials": {
-      "username": "",
-      "password": ""
-    }
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "bearer"
   },
   "body": {
-    "type": "none",
-    "text": {
-      "value": "",
-      "format": "application/json"
-    },
     "form": {
-      "isMultipart": false,
-      "fields": {}
+      "fields": {},
+      "isMultipart": false
     },
     "graphql": {
       "query": "",
       "variables": ""
+    },
+    "text": {
+      "format": "application/json",
+      "value": ""
+    },
+    "type": "none"
+  },
+  "collectionId": "291c0a7a7a4b4033b674821fcdedc48d",
+  "headers": {
+    "1889ce1fbf5c4fccbf82dce18709601c": {
+      "enabled": true,
+      "id": "1889ce1fbf5c4fccbf82dce18709601c",
+      "name": "accept",
+      "orderKey": "a0",
+      "value": "*/*"
     }
-  }
+  },
+  "id": "3afd1d0a44df40179e3c1ff9dda6b8a9",
+  "method": "GET",
+  "name": "",
+  "orderKey": "a0",
+  "pathParams": {},
+  "queryParams": {},
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "url": "https://bff.okala.com/api/store-grouper/v1/storegroup/1/available-stores",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
 }
