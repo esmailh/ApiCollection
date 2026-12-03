@@ -56,9 +56,5 @@
       "query": "",
       "variables": ""
     }
-  },
-  "_redacted": [
-    "auth.credentials.password",
-    "headers.1a20df7f9b694e3d9ed4f85cd695bf2f.value"
-  ]
+  }
 }

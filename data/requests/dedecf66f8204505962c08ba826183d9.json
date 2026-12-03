@@ -112,8 +112,5 @@
       "query": "",
       "variables": ""
     }
-  },
-  "_redacted": [
-    "auth.credentials.password"
-  ]
+  }
 }
