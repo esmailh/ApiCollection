@@ -1,16 +1,290 @@
 {
   "id": "9304b8d57f524f90b603e8888e15f0f1",
-  "metadata": {},
-  "collectionId": "c09efbafc05b42f8a0f37ecedcc43a3c",
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
   "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "collectionId": "c09efbafc05b42f8a0f37ecedcc43a3c",
+  "orderKey": "a0",
   "name": "",
-  "method": "GET",
   "url": "http://localhost:9181/api/v1/buy-again-recommendations/home?StoreIds=2064&StoreIds=8853&StoreIds=7054&StoreIds=7679&StoreIds=51601&StoreIds=2122&StoreIds=1986&StoreIds=7294&StoreIds=2099&StoreIds=7096&StoreIds=7636&StoreIds=7242&StoreIds=2223&StoreIds=8850&StoreIds=51602&StoreIds=5078&StoreIds=51573&StoreIds=51603&StoreIds=8934&StoreIds=8877",
+  "method": "GET",
+  "headers": {
+    "a93750fd6d8b43f485fdcf1777b9b608": {
+      "id": "a93750fd6d8b43f485fdcf1777b9b608",
+      "orderKey": "a0",
+      "name": "accept",
+      "value": "application/json, text/plain, */*",
+      "enabled": true
+    },
+    "857e03ab3d994dbeab94a1335c8d098a": {
+      "id": "857e03ab3d994dbeab94a1335c8d098a",
+      "orderKey": "a1",
+      "name": "accept-language",
+      "value": "en-GB,en-US;q=0.9,en;q=0.8",
+      "enabled": true
+    },
+    "52714f7a9d71486db78d16e4186f7897": {
+      "id": "52714f7a9d71486db78d16e4186f7897",
+      "orderKey": "a2",
+      "name": "advertising_id",
+      "value": "",
+      "enabled": true
+    },
+    "47db7047204542d9a0d1b9e553a7d04c": {
+      "id": "47db7047204542d9a0d1b9e553a7d04c",
+      "orderKey": "a3",
+      "name": "origin",
+      "value": "https://andromeda-dev.tapsi.markets",
+      "enabled": false
+    },
+    "399adad13ef64028a933975f74e19f60": {
+      "id": "399adad13ef64028a933975f74e19f60",
+      "orderKey": "a4",
+      "name": "priority",
+      "value": "u=1, i",
+      "enabled": true
+    },
+    "3f18c4333f014d059ef52fd85e241d35": {
+      "id": "3f18c4333f014d059ef52fd85e241d35",
+      "orderKey": "a5",
+      "name": "referer",
+      "value": "https://andromeda-dev.tapsi.markets/",
+      "enabled": false
+    },
+    "71f4ae05e1804cb09150da4b7a2de540": {
+      "id": "71f4ae05e1804cb09150da4b7a2de540",
+      "orderKey": "a6",
+      "name": "sec-ch-ua",
+      "value": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+      "enabled": true
+    },
+    "34ecd3f030c4488598ff0cc9b999a937": {
+      "id": "34ecd3f030c4488598ff0cc9b999a937",
+      "orderKey": "a7",
+      "name": "sec-ch-ua-mobile",
+      "value": "?0",
+      "enabled": true
+    },
+    "6b144c94beca456486a0d46c94f72332": {
+      "id": "6b144c94beca456486a0d46c94f72332",
+      "orderKey": "a8",
+      "name": "sec-ch-ua-platform",
+      "value": "\"Windows\"",
+      "enabled": true
+    },
+    "7a97660804b24c07aaef50cc87ac4f74": {
+      "id": "7a97660804b24c07aaef50cc87ac4f74",
+      "orderKey": "a9",
+      "name": "sec-fetch-dest",
+      "value": "empty",
+      "enabled": true
+    },
+    "f78971b9f5e94fb9bcd2225397f45941": {
+      "id": "f78971b9f5e94fb9bcd2225397f45941",
+      "orderKey": "aA",
+      "name": "sec-fetch-mode",
+      "value": "cors",
+      "enabled": true
+    },
+    "3ca3ace91cd84568b4bac33d306b4eb9": {
+      "id": "3ca3ace91cd84568b4bac33d306b4eb9",
+      "orderKey": "aB",
+      "name": "sec-fetch-site",
+      "value": "same-site",
+      "enabled": true
+    },
+    "875b8db7a8534e379fa34ec136e9e52e": {
+      "id": "875b8db7a8534e379fa34ec136e9e52e",
+      "orderKey": "aC",
+      "name": "session-id",
+      "value": "8655818e-a4e9-42fd-bd37-490a86235388",
+      "enabled": true
+    },
+    "bc5f78ee96404daa8c75cb27eb7b942a": {
+      "id": "bc5f78ee96404daa8c75cb27eb7b942a",
+      "orderKey": "aD",
+      "name": "source",
+      "value": "tapsiMarket",
+      "enabled": false
+    },
+    "1723e56675a843bc9359741524cdc7fc": {
+      "id": "1723e56675a843bc9359741524cdc7fc",
+      "orderKey": "aE",
+      "name": "ui-version",
+      "value": "2.0",
+      "enabled": true
+    },
+    "2cb3c225a7954d46ab519a5f404f38e6": {
+      "id": "2cb3c225a7954d46ab519a5f404f38e6",
+      "orderKey": "aF",
+      "name": "user-agent",
+      "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "enabled": true
+    },
+    "c72d9749b16247f8b07b35d21f04d7f4": {
+      "id": "c72d9749b16247f8b07b35d21f04d7f4",
+      "orderKey": "aG",
+      "name": "x-correlation-id",
+      "value": "f14adb37-5d52-4a60-9d88-9e70327832bc",
+      "enabled": true
+    },
+    "76d1e78f496e4712942e86b58b4287be": {
+      "id": "76d1e78f496e4712942e86b58b4287be",
+      "orderKey": "aH",
+      "name": "x-skip-authorization",
+      "value": "false",
+      "enabled": true
+    },
+    "8e07d78f4e1848709e6c4c30f34f0812": {
+      "id": "8e07d78f4e1848709e6c4c30f34f0812",
+      "orderKey": "aI",
+      "name": "Authorization",
+      "value": "",
+      "enabled": true
+    },
+    "46df339a7acb4ee4ad36240d25129a7d": {
+      "id": "46df339a7acb4ee4ad36240d25129a7d",
+      "orderKey": "a0",
+      "name": "accept",
+      "value": "application/json, text/plain, */*",
+      "enabled": true
+    },
+    "866872a66ea5495c933c09f6dac01ea9": {
+      "id": "866872a66ea5495c933c09f6dac01ea9",
+      "orderKey": "a1",
+      "name": "accept-language",
+      "value": "en-GB,en-US;q=0.9,en;q=0.8",
+      "enabled": true
+    },
+    "b931ceb8a08649d8a214801e3239e3b1": {
+      "id": "b931ceb8a08649d8a214801e3239e3b1",
+      "orderKey": "a2",
+      "name": "advertising_id",
+      "value": "",
+      "enabled": true
+    },
+    "b7516987d2994bdea37ceeb148432a08": {
+      "id": "b7516987d2994bdea37ceeb148432a08",
+      "orderKey": "a3",
+      "name": "origin",
+      "value": "https://andromeda-dev.tapsi.markets",
+      "enabled": true
+    },
+    "ce9c4d6023ac4637adde94db29061e50": {
+      "id": "ce9c4d6023ac4637adde94db29061e50",
+      "orderKey": "a4",
+      "name": "priority",
+      "value": "u=1, i",
+      "enabled": true
+    },
+    "3a149c469f7244e59a68252c9436e02d": {
+      "id": "3a149c469f7244e59a68252c9436e02d",
+      "orderKey": "a5",
+      "name": "referer",
+      "value": "https://andromeda-dev.tapsi.markets/",
+      "enabled": true
+    },
+    "bd73446450484337ba90770405ee90bd": {
+      "id": "bd73446450484337ba90770405ee90bd",
+      "orderKey": "a6",
+      "name": "sec-ch-ua",
+      "value": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+      "enabled": true
+    },
+    "482f03f873924a0b9beb52f7af3fad94": {
+      "id": "482f03f873924a0b9beb52f7af3fad94",
+      "orderKey": "a7",
+      "name": "sec-ch-ua-mobile",
+      "value": "?0",
+      "enabled": true
+    },
+    "91ba3ff2eb2f44c7a929b297bec8dac6": {
+      "id": "91ba3ff2eb2f44c7a929b297bec8dac6",
+      "orderKey": "a8",
+      "name": "sec-ch-ua-platform",
+      "value": "\"Windows\"",
+      "enabled": true
+    },
+    "393b0493c5734a36803515902d6ad1a7": {
+      "id": "393b0493c5734a36803515902d6ad1a7",
+      "orderKey": "a9",
+      "name": "sec-fetch-dest",
+      "value": "empty",
+      "enabled": true
+    },
+    "6427b7edfde44a7c8022a6b7932a2e9f": {
+      "id": "6427b7edfde44a7c8022a6b7932a2e9f",
+      "orderKey": "aA",
+      "name": "sec-fetch-mode",
+      "value": "cors",
+      "enabled": true
+    },
+    "fe3b20195d5d4bcebd7fa076ac6d4a47": {
+      "id": "fe3b20195d5d4bcebd7fa076ac6d4a47",
+      "orderKey": "aB",
+      "name": "sec-fetch-site",
+      "value": "same-site",
+      "enabled": true
+    },
+    "c963058c149842dab34325ac498d88f6": {
+      "id": "c963058c149842dab34325ac498d88f6",
+      "orderKey": "aC",
+      "name": "session-id",
+      "value": "8655818e-a4e9-42fd-bd37-490a86235388",
+      "enabled": true
+    },
+    "39e0fd4b0a42414b9b73e97a20a89b76": {
+      "id": "39e0fd4b0a42414b9b73e97a20a89b76",
+      "orderKey": "aD",
+      "name": "source",
+      "value": "tapsiMarket",
+      "enabled": true
+    },
+    "7e73924017cf40d4a3c3df89524c7c98": {
+      "id": "7e73924017cf40d4a3c3df89524c7c98",
+      "orderKey": "aE",
+      "name": "ui-version",
+      "value": "2.0",
+      "enabled": true
+    },
+    "8b9e8369a8f84140a789bd3d0ec9e6f3": {
+      "id": "8b9e8369a8f84140a789bd3d0ec9e6f3",
+      "orderKey": "aF",
+      "name": "user-agent",
+      "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "enabled": true
+    },
+    "c21233fd2766418b95099f2e1ba5056f": {
+      "id": "c21233fd2766418b95099f2e1ba5056f",
+      "orderKey": "aG",
+      "name": "x-correlation-id",
+      "value": "f14adb37-5d52-4a60-9d88-9e70327832bc",
+      "enabled": true
+    },
+    "c432e5bf79d4493c88c1cbfb41804537": {
+      "id": "c432e5bf79d4493c88c1cbfb41804537",
+      "orderKey": "aH",
+      "name": "x-skip-authorization",
+      "value": "false",
+      "enabled": true
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "auth": {
+    "type": "bearer",
+    "target": "headers",
+    "credentials": {
+      "username": "",
+      "password": ""
+    }
+  },
   "body": {
     "type": "none",
     "text": {
-      "format": "application/json",
-      "value": ""
+      "value": "",
+      "format": "application/json"
     },
     "form": {
       "isMultipart": false,
@@ -21,279 +295,8 @@
       "variables": ""
     }
   },
-  "pathParams": {},
-  "queryParams": {},
-  "headers": {
-    "a93750fd6d8b43f485fdcf1777b9b608": {
-      "id": "a93750fd6d8b43f485fdcf1777b9b608",
-      "name": "accept",
-      "value": "application/json, text/plain, */*",
-      "enabled": true,
-      "orderKey": "a0"
-    },
-    "857e03ab3d994dbeab94a1335c8d098a": {
-      "id": "857e03ab3d994dbeab94a1335c8d098a",
-      "name": "accept-language",
-      "value": "en-GB,en-US;q=0.9,en;q=0.8",
-      "enabled": true,
-      "orderKey": "a1"
-    },
-    "52714f7a9d71486db78d16e4186f7897": {
-      "id": "52714f7a9d71486db78d16e4186f7897",
-      "name": "advertising_id",
-      "value": "",
-      "enabled": true,
-      "orderKey": "a2"
-    },
-    "47db7047204542d9a0d1b9e553a7d04c": {
-      "id": "47db7047204542d9a0d1b9e553a7d04c",
-      "name": "origin",
-      "value": "https://andromeda-dev.tapsi.markets",
-      "enabled": false,
-      "orderKey": "a3"
-    },
-    "399adad13ef64028a933975f74e19f60": {
-      "id": "399adad13ef64028a933975f74e19f60",
-      "name": "priority",
-      "value": "u=1, i",
-      "enabled": true,
-      "orderKey": "a4"
-    },
-    "3f18c4333f014d059ef52fd85e241d35": {
-      "id": "3f18c4333f014d059ef52fd85e241d35",
-      "name": "referer",
-      "value": "https://andromeda-dev.tapsi.markets/",
-      "enabled": false,
-      "orderKey": "a5"
-    },
-    "71f4ae05e1804cb09150da4b7a2de540": {
-      "id": "71f4ae05e1804cb09150da4b7a2de540",
-      "name": "sec-ch-ua",
-      "value": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
-      "enabled": true,
-      "orderKey": "a6"
-    },
-    "34ecd3f030c4488598ff0cc9b999a937": {
-      "id": "34ecd3f030c4488598ff0cc9b999a937",
-      "name": "sec-ch-ua-mobile",
-      "value": "?0",
-      "enabled": true,
-      "orderKey": "a7"
-    },
-    "6b144c94beca456486a0d46c94f72332": {
-      "id": "6b144c94beca456486a0d46c94f72332",
-      "name": "sec-ch-ua-platform",
-      "value": "\"Windows\"",
-      "enabled": true,
-      "orderKey": "a8"
-    },
-    "7a97660804b24c07aaef50cc87ac4f74": {
-      "id": "7a97660804b24c07aaef50cc87ac4f74",
-      "name": "sec-fetch-dest",
-      "value": "empty",
-      "enabled": true,
-      "orderKey": "a9"
-    },
-    "f78971b9f5e94fb9bcd2225397f45941": {
-      "id": "f78971b9f5e94fb9bcd2225397f45941",
-      "name": "sec-fetch-mode",
-      "value": "cors",
-      "enabled": true,
-      "orderKey": "aA"
-    },
-    "3ca3ace91cd84568b4bac33d306b4eb9": {
-      "id": "3ca3ace91cd84568b4bac33d306b4eb9",
-      "name": "sec-fetch-site",
-      "value": "same-site",
-      "enabled": true,
-      "orderKey": "aB"
-    },
-    "875b8db7a8534e379fa34ec136e9e52e": {
-      "id": "875b8db7a8534e379fa34ec136e9e52e",
-      "name": "session-id",
-      "value": "8655818e-a4e9-42fd-bd37-490a86235388",
-      "enabled": true,
-      "orderKey": "aC"
-    },
-    "bc5f78ee96404daa8c75cb27eb7b942a": {
-      "id": "bc5f78ee96404daa8c75cb27eb7b942a",
-      "name": "source",
-      "value": "tapsiMarket",
-      "enabled": false,
-      "orderKey": "aD"
-    },
-    "1723e56675a843bc9359741524cdc7fc": {
-      "id": "1723e56675a843bc9359741524cdc7fc",
-      "name": "ui-version",
-      "value": "2.0",
-      "enabled": true,
-      "orderKey": "aE"
-    },
-    "2cb3c225a7954d46ab519a5f404f38e6": {
-      "id": "2cb3c225a7954d46ab519a5f404f38e6",
-      "name": "user-agent",
-      "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-      "enabled": true,
-      "orderKey": "aF"
-    },
-    "c72d9749b16247f8b07b35d21f04d7f4": {
-      "id": "c72d9749b16247f8b07b35d21f04d7f4",
-      "name": "x-correlation-id",
-      "value": "f14adb37-5d52-4a60-9d88-9e70327832bc",
-      "enabled": true,
-      "orderKey": "aG"
-    },
-    "76d1e78f496e4712942e86b58b4287be": {
-      "id": "76d1e78f496e4712942e86b58b4287be",
-      "name": "x-skip-authorization",
-      "value": "false",
-      "enabled": true,
-      "orderKey": "aH"
-    },
-    "8e07d78f4e1848709e6c4c30f34f0812": {
-      "name": "Authorization",
-      "value": "",
-      "enabled": true,
-      "id": "8e07d78f4e1848709e6c4c30f34f0812",
-      "orderKey": "aI"
-    },
-    "46df339a7acb4ee4ad36240d25129a7d": {
-      "id": "46df339a7acb4ee4ad36240d25129a7d",
-      "name": "accept",
-      "value": "application/json, text/plain, */*",
-      "enabled": true,
-      "orderKey": "a0"
-    },
-    "866872a66ea5495c933c09f6dac01ea9": {
-      "id": "866872a66ea5495c933c09f6dac01ea9",
-      "name": "accept-language",
-      "value": "en-GB,en-US;q=0.9,en;q=0.8",
-      "enabled": true,
-      "orderKey": "a1"
-    },
-    "b931ceb8a08649d8a214801e3239e3b1": {
-      "id": "b931ceb8a08649d8a214801e3239e3b1",
-      "name": "advertising_id",
-      "value": "",
-      "enabled": true,
-      "orderKey": "a2"
-    },
-    "b7516987d2994bdea37ceeb148432a08": {
-      "id": "b7516987d2994bdea37ceeb148432a08",
-      "name": "origin",
-      "value": "https://andromeda-dev.tapsi.markets",
-      "enabled": true,
-      "orderKey": "a3"
-    },
-    "ce9c4d6023ac4637adde94db29061e50": {
-      "id": "ce9c4d6023ac4637adde94db29061e50",
-      "name": "priority",
-      "value": "u=1, i",
-      "enabled": true,
-      "orderKey": "a4"
-    },
-    "3a149c469f7244e59a68252c9436e02d": {
-      "id": "3a149c469f7244e59a68252c9436e02d",
-      "name": "referer",
-      "value": "https://andromeda-dev.tapsi.markets/",
-      "enabled": true,
-      "orderKey": "a5"
-    },
-    "bd73446450484337ba90770405ee90bd": {
-      "id": "bd73446450484337ba90770405ee90bd",
-      "name": "sec-ch-ua",
-      "value": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
-      "enabled": true,
-      "orderKey": "a6"
-    },
-    "482f03f873924a0b9beb52f7af3fad94": {
-      "id": "482f03f873924a0b9beb52f7af3fad94",
-      "name": "sec-ch-ua-mobile",
-      "value": "?0",
-      "enabled": true,
-      "orderKey": "a7"
-    },
-    "91ba3ff2eb2f44c7a929b297bec8dac6": {
-      "id": "91ba3ff2eb2f44c7a929b297bec8dac6",
-      "name": "sec-ch-ua-platform",
-      "value": "\"Windows\"",
-      "enabled": true,
-      "orderKey": "a8"
-    },
-    "393b0493c5734a36803515902d6ad1a7": {
-      "id": "393b0493c5734a36803515902d6ad1a7",
-      "name": "sec-fetch-dest",
-      "value": "empty",
-      "enabled": true,
-      "orderKey": "a9"
-    },
-    "6427b7edfde44a7c8022a6b7932a2e9f": {
-      "id": "6427b7edfde44a7c8022a6b7932a2e9f",
-      "name": "sec-fetch-mode",
-      "value": "cors",
-      "enabled": true,
-      "orderKey": "aA"
-    },
-    "fe3b20195d5d4bcebd7fa076ac6d4a47": {
-      "id": "fe3b20195d5d4bcebd7fa076ac6d4a47",
-      "name": "sec-fetch-site",
-      "value": "same-site",
-      "enabled": true,
-      "orderKey": "aB"
-    },
-    "c963058c149842dab34325ac498d88f6": {
-      "id": "c963058c149842dab34325ac498d88f6",
-      "name": "session-id",
-      "value": "8655818e-a4e9-42fd-bd37-490a86235388",
-      "enabled": true,
-      "orderKey": "aC"
-    },
-    "39e0fd4b0a42414b9b73e97a20a89b76": {
-      "id": "39e0fd4b0a42414b9b73e97a20a89b76",
-      "name": "source",
-      "value": "tapsiMarket",
-      "enabled": true,
-      "orderKey": "aD"
-    },
-    "7e73924017cf40d4a3c3df89524c7c98": {
-      "id": "7e73924017cf40d4a3c3df89524c7c98",
-      "name": "ui-version",
-      "value": "2.0",
-      "enabled": true,
-      "orderKey": "aE"
-    },
-    "8b9e8369a8f84140a789bd3d0ec9e6f3": {
-      "id": "8b9e8369a8f84140a789bd3d0ec9e6f3",
-      "name": "user-agent",
-      "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-      "enabled": true,
-      "orderKey": "aF"
-    },
-    "c21233fd2766418b95099f2e1ba5056f": {
-      "id": "c21233fd2766418b95099f2e1ba5056f",
-      "name": "x-correlation-id",
-      "value": "f14adb37-5d52-4a60-9d88-9e70327832bc",
-      "enabled": true,
-      "orderKey": "aG"
-    },
-    "c432e5bf79d4493c88c1cbfb41804537": {
-      "id": "c432e5bf79d4493c88c1cbfb41804537",
-      "name": "x-skip-authorization",
-      "value": "false",
-      "enabled": true,
-      "orderKey": "aH"
-    }
-  },
-  "auth": {
-    "type": "bearer",
-    "credentials": {
-      "username": "",
-      "password": ""
-    },
-    "target": "headers"
-  },
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "orderKey": "a0"
+  "_redacted": [
+    "auth.credentials.password",
+    "headers.8e07d78f4e1848709e6c4c30f34f0812.value"
+  ]
 }

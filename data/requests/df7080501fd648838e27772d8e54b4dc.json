@@ -1,16 +1,38 @@
 {
   "id": "df7080501fd648838e27772d8e54b4dc",
-  "metadata": {},
-  "collectionId": "6710a2d13a8a4f04ae05dbb6448bb09e",
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
   "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "collectionId": "6710a2d13a8a4f04ae05dbb6448bb09e",
+  "orderKey": "a0",
   "name": "",
-  "method": "GET",
   "url": "typesense-dev.okala.com/collections/unicorn_Products_TYPESENSE_V14_Development",
+  "method": "GET",
+  "headers": {
+    "ffce0b84808744e39cc5e04f9b6cdbb8": {
+      "id": "ffce0b84808744e39cc5e04f9b6cdbb8",
+      "orderKey": "a0",
+      "name": "x-typesense-api-key",
+      "value": "jguhZJjpL9wB9MoinrhjJ08aonJV8HtP",
+      "enabled": true
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "auth": {
+    "type": "none",
+    "target": "headers",
+    "credentials": {
+      "username": "",
+      "password": ""
+    }
+  },
   "body": {
     "type": "none",
     "text": {
-      "format": "application/json",
-      "value": ""
+      "value": "",
+      "format": "application/json"
     },
     "form": {
       "isMultipart": false,
@@ -20,28 +42,5 @@
       "query": "",
       "variables": ""
     }
-  },
-  "pathParams": {},
-  "queryParams": {},
-  "headers": {
-    "ffce0b84808744e39cc5e04f9b6cdbb8": {
-      "id": "ffce0b84808744e39cc5e04f9b6cdbb8",
-      "name": "x-typesense-api-key",
-      "value": "jguhZJjpL9wB9MoinrhjJ08aonJV8HtP",
-      "enabled": true,
-      "orderKey": "a0"
-    }
-  },
-  "auth": {
-    "type": "none",
-    "credentials": {
-      "username": "",
-      "password": ""
-    },
-    "target": "headers"
-  },
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "orderKey": "a0"
+  }
 }

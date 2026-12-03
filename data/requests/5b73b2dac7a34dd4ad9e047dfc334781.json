@@ -1,16 +1,30 @@
 {
   "id": "5b73b2dac7a34dd4ad9e047dfc334781",
-  "metadata": {},
-  "collectionId": "dd91c6604b0149288633ad8377851c48",
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
   "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "collectionId": "dd91c6604b0149288633ad8377851c48",
+  "orderKey": "a0",
   "name": "GetAnnouncementType",
-  "method": "GET",
   "url": "https://dev-bff.okala.com/api/titanic/v1/Announcement/announcement-type",
+  "method": "GET",
+  "headers": {},
+  "pathParams": {},
+  "queryParams": {},
+  "auth": {
+    "type": "inherited",
+    "target": "headers",
+    "credentials": {
+      "username": "",
+      "password": ""
+    }
+  },
   "body": {
     "type": "none",
     "text": {
-      "format": "application/json",
-      "value": ""
+      "value": "",
+      "format": "application/json"
     },
     "form": {
       "isMultipart": false,
@@ -20,20 +34,5 @@
       "query": "",
       "variables": ""
     }
-  },
-  "pathParams": {},
-  "queryParams": {},
-  "headers": {},
-  "auth": {
-    "type": "inherited",
-    "credentials": {
-      "username": "",
-      "password": ""
-    },
-    "target": "headers"
-  },
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "orderKey": "a0"
+  }
 }

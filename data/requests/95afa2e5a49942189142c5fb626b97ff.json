@@ -1,16 +1,52 @@
 {
   "id": "95afa2e5a49942189142c5fb626b97ff",
-  "metadata": {},
-  "collectionId": "dd91c6604b0149288633ad8377851c48",
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
   "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "collectionId": "dd91c6604b0149288633ad8377851c48",
+  "orderKey": "a4",
   "name": "DeleteAnnouncement",
-  "method": "DELETE",
   "url": "https://dev-bff.okala.com/api/titanic/v1/Announcement/7",
+  "method": "DELETE",
+  "headers": {
+    "260c7988967e42008ecf367cb739bac8": {
+      "id": "260c7988967e42008ecf367cb739bac8",
+      "orderKey": "a0",
+      "name": "accept",
+      "value": "*/*",
+      "enabled": true
+    },
+    "a2e086332dd24cdab1f239b0d7687b73": {
+      "id": "a2e086332dd24cdab1f239b0d7687b73",
+      "orderKey": "a1",
+      "name": "Authorization",
+      "value": "",
+      "enabled": true
+    },
+    "fb75fefffa4047af8e605f0ce3bed90f": {
+      "id": "fb75fefffa4047af8e605f0ce3bed90f",
+      "orderKey": "a2",
+      "name": "Content-Type",
+      "value": "application/json",
+      "enabled": true
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "auth": {
+    "type": "bearer",
+    "target": "headers",
+    "credentials": {
+      "username": "",
+      "password": ""
+    }
+  },
   "body": {
     "type": "none",
     "text": {
-      "format": "application/json",
-      "value": ""
+      "value": "",
+      "format": "application/json"
     },
     "form": {
       "isMultipart": false,
@@ -21,41 +57,8 @@
       "variables": ""
     }
   },
-  "pathParams": {},
-  "queryParams": {},
-  "headers": {
-    "260c7988967e42008ecf367cb739bac8": {
-      "id": "260c7988967e42008ecf367cb739bac8",
-      "name": "accept",
-      "value": "*/*",
-      "enabled": true,
-      "orderKey": "a0"
-    },
-    "a2e086332dd24cdab1f239b0d7687b73": {
-      "id": "a2e086332dd24cdab1f239b0d7687b73",
-      "name": "Authorization",
-      "value": "",
-      "enabled": true,
-      "orderKey": "a1"
-    },
-    "fb75fefffa4047af8e605f0ce3bed90f": {
-      "id": "fb75fefffa4047af8e605f0ce3bed90f",
-      "name": "Content-Type",
-      "value": "application/json",
-      "enabled": true,
-      "orderKey": "a2"
-    }
-  },
-  "auth": {
-    "type": "bearer",
-    "credentials": {
-      "username": "",
-      "password": ""
-    },
-    "target": "headers"
-  },
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "orderKey": "a4"
+  "_redacted": [
+    "auth.credentials.password",
+    "headers.a2e086332dd24cdab1f239b0d7687b73.value"
+  ]
 }

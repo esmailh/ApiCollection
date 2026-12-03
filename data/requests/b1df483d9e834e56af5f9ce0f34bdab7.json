@@ -1,0 +1,49 @@
+{
+  "id": "b1df483d9e834e56af5f9ce0f34bdab7",
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "collectionId": "51e13acd62d64e9e86746da90413c530",
+  "orderKey": "a0",
+  "name": "",
+  "url": "https://jrun.okala.com/rest/assets/1.0/object/navlist/aql",
+  "method": "POST",
+  "headers": {
+    "f67f72aedb54495086ab9c191cc75867": {
+      "id": "f67f72aedb54495086ab9c191cc75867",
+      "orderKey": "a0",
+      "name": "Accept",
+      "value": "application/json",
+      "enabled": true
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "auth": {
+    "type": "bearer",
+    "target": "headers",
+    "credentials": {
+      "username": "",
+      "password": ""
+    }
+  },
+  "body": {
+    "type": "text",
+    "text": {
+      "value": "{\n  \"page\": 100,\n  \"asc\": 1,\n  \"objectTypeId\": 59,\n  \"objectId\": 56537,\n  \"objectSchemaId\": 39,\n  \"qlQuery\": \"EmployeeStatus in (فعال, \\\"در حال استخدام\\\")\",\n  \"resultsPerPage\": 100,\n  \"orderByTypeAttrId\": 226,\n  \"includeAttributes\": true,\n  \"attributesToDisplay\": {\n    \"attributesToDisplayIds\": [\n      226, \n      376, \n      229, \n      230, \n      231, \n      377,\n      379, \n      380, \n      233, \n      385, \n      234, \n      1123,\n      479, \n      396, \n      1131  \n    ]\n  }\n}",
+      "format": "application/json"
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "_redacted": [
+    "auth.credentials.password"
+  ]
+}

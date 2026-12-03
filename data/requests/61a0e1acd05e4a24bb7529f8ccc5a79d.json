@@ -1,16 +1,30 @@
 {
   "id": "61a0e1acd05e4a24bb7529f8ccc5a79d",
-  "metadata": {},
-  "collectionId": null,
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
   "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "collectionId": null,
+  "orderKey": "a0",
   "name": "",
-  "method": "POST",
   "url": "https://dev-apigateway.okala.com/api/unicorn/v1/catalog/recommendation",
+  "method": "POST",
+  "headers": {},
+  "pathParams": {},
+  "queryParams": {},
+  "auth": {
+    "type": "none",
+    "target": "headers",
+    "credentials": {
+      "username": "",
+      "password": ""
+    }
+  },
   "body": {
     "type": "text",
     "text": {
-      "format": "application/json",
-      "value": "[\n  {\n    \"StoreId\": 7096,\n    \"ProductIds\": [430]\n  }\n]"
+      "value": "[\n  {\n    \"StoreId\": 7096,\n    \"ProductIds\": [430],\n    \"IsInCartPage\":true\n  }\n]",
+      "format": "application/json"
     },
     "form": {
       "isMultipart": false,
@@ -20,20 +34,5 @@
       "query": "",
       "variables": ""
     }
-  },
-  "pathParams": {},
-  "queryParams": {},
-  "headers": {},
-  "auth": {
-    "type": "none",
-    "credentials": {
-      "username": "",
-      "password": ""
-    },
-    "target": "headers"
-  },
-  "settings": {
-    "graphqlSchemaFetch": true
-  },
-  "orderKey": "a0"
+  }
 }
