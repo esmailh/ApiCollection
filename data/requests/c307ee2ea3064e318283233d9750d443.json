@@ -1,0 +1,42 @@
+{
+  "_redacted": [
+    "auth.credentials.password"
+  ],
+  "auth": {
+    "credentials": {
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "bearer"
+  },
+  "body": {
+    "form": {
+      "fields": {},
+      "isMultipart": false
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    },
+    "text": {
+      "format": "application/json",
+      "value": "{\n   \"isProduceToDefaultTopic\": false\n}"
+    },
+    "type": "text"
+  },
+  "collectionId": "2d085d8cdeb04b82a0a500e3c9ee3e3d",
+  "headers": {},
+  "id": "c307ee2ea3064e318283233d9750d443",
+  "metadata": {},
+  "method": "POST",
+  "name": "",
+  "orderKey": "a0",
+  "pathParams": {},
+  "queryParams": {},
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "url": "https://dev-bff.okala.com/api/azarakhsh/v1/product-profile-barcodes/sync",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
+}

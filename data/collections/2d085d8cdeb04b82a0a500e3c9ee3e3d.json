@@ -1,0 +1,19 @@
+{
+  "auth": {
+    "credentials": {
+      "password": "",
+      "username": ""
+    },
+    "target": "headers",
+    "type": "none"
+  },
+  "icon": {
+    "color": "gray",
+    "name": "default"
+  },
+  "id": "2d085d8cdeb04b82a0a500e3c9ee3e3d",
+  "metadata": {},
+  "name": "UnicornSync",
+  "orderKey": "a9",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c"
+}
