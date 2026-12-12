@@ -1,0 +1,42 @@
+{
+  "id": "4af8178a81fe4928bfdf042b923f62ef",
+  "metadata": {},
+  "collectionId": "b8263d3f979044c487307748b91522be",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "",
+  "method": "POST",
+  "url": "https://bff.okala.com/api/azarakhsh/v1/product-profile-barcodes/sync",
+  "body": {
+    "type": "text",
+    "text": {
+      "format": "application/json",
+      "value": "{\n  \"isProduceToDefaultTopic\": false\n}"
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "headers": {},
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "orderKey": "a1",
+  "_redacted": [
+    "auth.credentials.password"
+  ]
+}
