@@ -5,7 +5,7 @@
   "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
   "name": "",
   "method": "POST",
-  "url": "https://apigateway-stg.okala.com/api/unicorn/v1/catalog/recommendation",
+  "url": "https://apigateway-stg.okala.com/api/unicorn/v1/catalog/recommendation?isInCartPage=true",
   "body": {
     "type": "text",
     "text": {
