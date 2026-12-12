@@ -8,8 +8,8 @@
   "excludeSecrets": true,
   "collections": {
     "workspaces": 1,
-    "collections": 9,
-    "requestspecs": 24,
+    "collections": 8,
+    "requestspecs": 17,
     "environments": 1,
     "variables": 0,
     "variablevalues": 0
