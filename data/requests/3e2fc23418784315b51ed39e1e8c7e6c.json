@@ -41,7 +41,7 @@
   "settings": {
     "graphqlSchemaFetch": true
   },
-  "url": "https://typesense-prod.okala.com/collections/unicorn_Products_TYPESENSE_V11_Stage/documents/search?q=*&query_by=barcode&filter_by=barcode:=6260265100264'",
+  "url": "https://typesense-prod.okala.com/collections/unicorn_Products_TYPESENSE_V11_Stage/documents/search?q=*&query_by=barcode&filter_by=barcode:=b071255134'",
   "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
   "metadata": {}
 }

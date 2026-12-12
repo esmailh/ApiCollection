@@ -1,0 +1,183 @@
+{
+  "id": "92d17ace36c34fae8878f956d3c335ed",
+  "metadata": {},
+  "collectionId": "b8263d3f979044c487307748b91522be",
+  "workspaceId": "95d4c4b3e4764c7c9113fe95f9d1773c",
+  "name": "",
+  "method": "POST",
+  "url": "https://apigateway-stg.okala.com/api/unicorn/v1/catalog/recommendation",
+  "body": {
+    "type": "text",
+    "text": {
+      "format": "application/json",
+      "value": "[\n  {\n    \"StoreId\": 2122,\n    \"ProductIds\": [\n      428\n    ]\n  }\n]"
+    },
+    "form": {
+      "isMultipart": false,
+      "fields": {}
+    },
+    "graphql": {
+      "query": "",
+      "variables": ""
+    }
+  },
+  "pathParams": {},
+  "queryParams": {},
+  "headers": {
+    "9b2e30198d2a47f09aea148555512948": {
+      "id": "9b2e30198d2a47f09aea148555512948",
+      "name": "accept",
+      "value": "application/json, text/plain, */*",
+      "enabled": true,
+      "orderKey": "a0"
+    },
+    "f341abbbdfd9421aa0b20105c5dd7810": {
+      "id": "f341abbbdfd9421aa0b20105c5dd7810",
+      "name": "accept-language",
+      "value": "fa-IR,fa;q=0.9,en-US;q=0.8,en;q=0.7",
+      "enabled": true,
+      "orderKey": "a1"
+    },
+    "e6c985f54be24b75b7afef0653220618": {
+      "id": "e6c985f54be24b75b7afef0653220618",
+      "name": "advertising_id",
+      "value": "null",
+      "enabled": true,
+      "orderKey": "a2"
+    },
+    "bb50bb621be74b9bab3a9a6891c869a8": {
+      "id": "bb50bb621be74b9bab3a9a6891c869a8",
+      "name": "idfa",
+      "value": "null",
+      "enabled": true,
+      "orderKey": "a3"
+    },
+    "2bda26b0369b4709a90d4ab24a62e80f": {
+      "id": "2bda26b0369b4709a90d4ab24a62e80f",
+      "name": "metrix_user_id",
+      "value": "null",
+      "enabled": true,
+      "orderKey": "a4"
+    },
+    "70a1babd766b425b909651e00d2d15d2": {
+      "id": "70a1babd766b425b909651e00d2d15d2",
+      "name": "origin",
+      "value": "https://sear-891-stg.okala.ir",
+      "enabled": true,
+      "orderKey": "a5"
+    },
+    "1853f5e19b9f47bd84a5f1a1deffaaf8": {
+      "id": "1853f5e19b9f47bd84a5f1a1deffaaf8",
+      "name": "priority",
+      "value": "u=1, i",
+      "enabled": true,
+      "orderKey": "a6"
+    },
+    "d148bad892f648ed9c8c3466c5f4874c": {
+      "id": "d148bad892f648ed9c8c3466c5f4874c",
+      "name": "referer",
+      "value": "https://sear-891-stg.okala.ir/",
+      "enabled": true,
+      "orderKey": "a7"
+    },
+    "1261b7a515464f23af62b49f3662e406": {
+      "id": "1261b7a515464f23af62b49f3662e406",
+      "name": "sec-ch-ua",
+      "value": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"",
+      "enabled": true,
+      "orderKey": "a8"
+    },
+    "34481070997647a88175f425238232ed": {
+      "id": "34481070997647a88175f425238232ed",
+      "name": "sec-ch-ua-mobile",
+      "value": "?0",
+      "enabled": true,
+      "orderKey": "a9"
+    },
+    "078e0b943cbf48769ea9c0703d3c0a69": {
+      "id": "078e0b943cbf48769ea9c0703d3c0a69",
+      "name": "sec-ch-ua-platform",
+      "value": "\"Windows\"",
+      "enabled": true,
+      "orderKey": "aA"
+    },
+    "82e494a9a7d947beb48b67ef88a8f370": {
+      "id": "82e494a9a7d947beb48b67ef88a8f370",
+      "name": "sec-fetch-dest",
+      "value": "empty",
+      "enabled": true,
+      "orderKey": "aB"
+    },
+    "30d7a9c61d484d539dc7fd570d625cb3": {
+      "id": "30d7a9c61d484d539dc7fd570d625cb3",
+      "name": "sec-fetch-mode",
+      "value": "cors",
+      "enabled": true,
+      "orderKey": "aC"
+    },
+    "b2371bd129514347a1d64325943025b7": {
+      "id": "b2371bd129514347a1d64325943025b7",
+      "name": "sec-fetch-site",
+      "value": "cross-site",
+      "enabled": true,
+      "orderKey": "aD"
+    },
+    "aa005cedd8d24045930ad18c46691b14": {
+      "id": "aa005cedd8d24045930ad18c46691b14",
+      "name": "session-id",
+      "value": "2c559046-455d-4d28-b552-259138136a95",
+      "enabled": true,
+      "orderKey": "aE"
+    },
+    "500b4f5d462a429581a9dae2b5ab16b4": {
+      "id": "500b4f5d462a429581a9dae2b5ab16b4",
+      "name": "source",
+      "value": "okala",
+      "enabled": true,
+      "orderKey": "aF"
+    },
+    "a93f0a87956841ee87c41457d0c06fdc": {
+      "id": "a93f0a87956841ee87c41457d0c06fdc",
+      "name": "ui-version",
+      "value": "2.0",
+      "enabled": true,
+      "orderKey": "aG"
+    },
+    "4447b39686684f9c8405edfed6e8a434": {
+      "id": "4447b39686684f9c8405edfed6e8a434",
+      "name": "user-agent",
+      "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "enabled": true,
+      "orderKey": "aH"
+    },
+    "9ef465859c7941e8a31720cd794d2e96": {
+      "id": "9ef465859c7941e8a31720cd794d2e96",
+      "name": "x-correlation-id",
+      "value": "812cfd15-1875-4589-835e-7d529524bd48",
+      "enabled": true,
+      "orderKey": "aI"
+    },
+    "130dfb91c55d4dc28e913bf582a0fcd6": {
+      "id": "130dfb91c55d4dc28e913bf582a0fcd6",
+      "name": "x-user-unique-id",
+      "value": "930e960a-97a7-4129-80ae-744066e5b192",
+      "enabled": true,
+      "orderKey": "aJ"
+    }
+  },
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "username": "",
+      "password": ""
+    },
+    "target": "headers"
+  },
+  "settings": {
+    "graphqlSchemaFetch": true
+  },
+  "orderKey": "a0",
+  "_redacted": [
+    "auth.credentials.password"
+  ]
+}
